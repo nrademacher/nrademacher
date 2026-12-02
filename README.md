@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Nikolay
 
-<!--
-**nrademacher/nrademacher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer based in Aachen, Germany, with around five years of professional experience developing web applications.
 
-Here are some ideas to get you started:
+My main focus is frontend development with **React and TypeScript**, alongside fullstack development using **Node.js**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I've worked on multi-tenant B2B SaaS platforms, security-related applications, and products developed from concept through launch.
+
+**Core technologies:** React · TypeScript · Node.js · Material UI · SQL · Jest · Playwright
+
+I'm currently open to frontend and fullstack software engineering opportunities.
+
+[LinkedIn](https://www.linkedin.com/in/nikolayrademacher-4b01891b8)
